@@ -1,6 +1,6 @@
 # SignOff
 
-**Live demo:** https://cyphermonkeylabs.github.io/signoff/  
+**Live demo:** https://cyphermonkeylabs.com/signoff/  
 **Source:** https://github.com/CypherMonkeyLabs/signoff  
 **License:** MIT
 
