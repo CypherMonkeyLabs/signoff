@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SignOff · CypherMonkey Labs</title><meta name="description" content="Turn user stories into browser test evidence and an APPROVED or BLOCKED sign-off decision, in one command.">
+<style>
+:root{--bg:#fbfbf8;--ink:#17201a;--mut:#4d5a50;--card:#fff;--line:#d6dccf;--acc:#1f6b3a;--code:#f1f3ec}
+@media (prefers-color-scheme:dark){:root{--bg:#121714;--ink:#e8eee9;--mut:#a5b2a8;--card:#1a211d;--line:#2d3830;--acc:#7fd39b;--code:#0e1310}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:880px;margin:0 auto;padding:2rem 1.2rem 4rem}h1{font-size:2rem;margin:.2rem 0}h2{margin-top:2rem;font-size:1.25rem}
+.tag{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:99px;padding:.1rem .7rem;font-size:.8rem;font-weight:600}
+.lede{color:var(--mut);font-size:1.08rem}a{color:var(--acc)}pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem;overflow:auto;font-size:.85rem;line-height:1.45}
+code{font-family:ui-monospace,Menlo,Consolas,monospace}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top;font-size:.93rem}
+th{background:var(--code)}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1.2rem;margin:1rem 0}
+button,select{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:6px;padding:.4rem .7rem}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{margin-top:3rem;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line);padding-top:1rem}
+.turn{margin:.4rem 0;padding:.5rem .8rem;border-left:4px solid var(--line);background:var(--card)}.turn.trainee{border-color:var(--acc)}.turn b{display:block;font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.score{font-size:1.4rem;font-weight:700}
+</style></head><body><main><span class="tag">LAB · invented app and stories</span><h1>SignOff</h1>
+<p class="lede">One command turns user stories into test cases, runs them in a real browser, collects a screenshot per acceptance criterion, and ends with a sign-off decision: APPROVED or BLOCKED.</p>
+<p><a href="https://github.com/CypherMonkeyLabs/signoff">Source on GitHub</a> · Node 22.18+ · Playwright · MIT</p>
+<h2>See real reports</h2>
+<ul><li><a href="demo/approved.html">Approved run</a>: every acceptance criterion passed.</li>
+<li><a href="demo/blocked.html">Blocked run</a>: a broken sign-in fault is injected and the report names the blockers.</li></ul>
+<p>Each report is a single accessible HTML file with light and dark themes, a settings panel and the evidence screenshots embedded.</p>
+<h2>Why it matters</h2><p>Test tools usually record results someone else produced. SignOff starts one step earlier, at the story, flags wording it cannot test instead of skipping it, and writes the evidence itself. Exit codes are stable, so a script or an agent can branch on the decision.</p>
+<h2>Run it</h2><pre><code>npm install &amp;&amp; npx playwright install chromium
+npm run signoff -- run stories --out signoff-out
+npm run test:all</code></pre>
+<p>You get <code>report.html</code>, <code>signoff.md</code>, <code>traceability.csv</code>, a Notion-ready <code>notion-import.csv</code>, <code>results.json</code> and an <code>evidence/</code> folder.</p>
+<footer>Inspired by Andrej Karpathy; built with Grok Bot. CypherMonkey Labs. MIT license. LAB project: every name and flow is invented.</footer></main></body></html>

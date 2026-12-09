@@ -1,0 +1,92 @@
+{
+  "decision": "BLOCKED",
+  "totals": {
+    "cases": 6,
+    "pass": 3,
+    "fail": 3,
+    "ambiguous": 0
+  },
+  "blockers": [
+    {
+      "storyId": "US-101",
+      "caseId": "TC-US-101-AC1",
+      "kind": "FAIL",
+      "message": "Expected to be on /welcome but the URL is /login."
+    },
+    {
+      "storyId": "US-103",
+      "caseId": "TC-US-103-AC1",
+      "kind": "FAIL",
+      "message": "Could not find a button named \"Sign out\" within 3s."
+    },
+    {
+      "storyId": "US-103",
+      "caseId": "TC-US-103-AC2",
+      "kind": "FAIL",
+      "message": "Could not find a button named \"Sign out\" within 3s."
+    }
+  ],
+  "fixtureFault": "login-broken",
+  "cases": [
+    {
+      "id": "TC-US-101-AC1",
+      "story": "US-101",
+      "criterion": "Valid credentials open the account",
+      "fingerprint": "8a6d4cb0",
+      "result": "FAIL",
+      "evidence": "evidence/TC-US-101-AC1.png",
+      "evidenceSha256": "be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838",
+      "notes": "Expected to be on /welcome but the URL is /login."
+    },
+    {
+      "id": "TC-US-101-AC2",
+      "story": "US-101",
+      "criterion": "Wrong password shows an error",
+      "fingerprint": "b93c097e",
+      "result": "PASS",
+      "evidence": "evidence/TC-US-101-AC2.png",
+      "evidenceSha256": "be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838",
+      "notes": ""
+    },
+    {
+      "id": "TC-US-102-AC1",
+      "story": "US-102",
+      "criterion": "A complete form is accepted",
+      "fingerprint": "41873003",
+      "result": "PASS",
+      "evidence": "evidence/TC-US-102-AC1.png",
+      "evidenceSha256": "e302c1a0f53e140c449cc057cfbb87fe7541a1d455e2b1cce37de14a8bdae274",
+      "notes": ""
+    },
+    {
+      "id": "TC-US-102-AC2",
+      "story": "US-102",
+      "criterion": "A missing name is rejected",
+      "fingerprint": "b255ef51",
+      "result": "PASS",
+      "evidence": "evidence/TC-US-102-AC2.png",
+      "evidenceSha256": "499a16684f2eb277c674ced7908027fddda1aea0a7d82958f2500f5e56aa7879",
+      "notes": ""
+    },
+    {
+      "id": "TC-US-103-AC1",
+      "story": "US-103",
+      "criterion": "Signing out returns to the login page",
+      "fingerprint": "930495d8",
+      "result": "FAIL",
+      "evidence": "evidence/TC-US-103-AC1.png",
+      "evidenceSha256": "be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838",
+      "notes": "Could not find a button named \"Sign out\" within 3s."
+    },
+    {
+      "id": "TC-US-103-AC2",
+      "story": "US-103",
+      "criterion": "The account page is closed after signing out",
+      "fingerprint": "48667c08",
+      "result": "FAIL",
+      "evidence": "evidence/TC-US-103-AC2.png",
+      "evidenceSha256": "be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838",
+      "notes": "Could not find a button named \"Sign out\" within 3s."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Case: TC-US-901-AC3
+Story: US-901
+Criterion: AC3
+Status: NOT EXECUTED
+- STEP_NOT_IN_VOCABULARY (line 16): "When I open "https://example.com"" does not match a supported step. See skills/signoff/SKILL.md for the vocabulary.

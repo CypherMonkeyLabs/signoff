@@ -1,0 +1,7 @@
+Name,Story,Criterion,Result,Evidence,Notes
+TC-US-101-AC1,US-101: Sign in to the account,Valid credentials open the account,PASS,evidence/TC-US-101-AC1.png,
+TC-US-101-AC2,US-101: Sign in to the account,Wrong password shows an error,PASS,evidence/TC-US-101-AC2.png,
+TC-US-102-AC1,US-102: Send a message through the contact form,A complete form is accepted,PASS,evidence/TC-US-102-AC1.png,
+TC-US-102-AC2,US-102: Send a message through the contact form,A missing name is rejected,PASS,evidence/TC-US-102-AC2.png,
+TC-US-103-AC1,US-103: Sign out of the account,Signing out returns to the login page,PASS,evidence/TC-US-103-AC1.png,
+TC-US-103-AC2,US-103: Sign out of the account,The account page is closed after signing out,PASS,evidence/TC-US-103-AC2.png,

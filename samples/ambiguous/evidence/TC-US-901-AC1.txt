@@ -1,0 +1,5 @@
+Case: TC-US-901-AC1
+Story: US-901
+Criterion: AC1
+Status: NOT EXECUTED
+- VAGUE_WORDING (line 8): "the page responds quickly and looks nice" uses the untestable word "quickly". Say what is observed.

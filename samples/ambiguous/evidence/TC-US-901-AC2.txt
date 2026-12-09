@@ -1,0 +1,5 @@
+Case: TC-US-901-AC2
+Story: US-901
+Criterion: AC2
+Status: NOT EXECUTED
+- NO_OUTCOME_ASSERTION (line 10): AC2 has no "Then" step, so nothing is checked. A criterion without an outcome would pass for free.

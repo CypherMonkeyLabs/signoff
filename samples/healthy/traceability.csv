@@ -1,0 +1,7 @@
+story_id,story_title,case_id,criterion,result,evidence,evidence_sha256,notes
+US-101,Sign in to the account,TC-US-101-AC1,Valid credentials open the account,PASS,evidence/TC-US-101-AC1.png,04c47d2b8d7bddb1c3f0a1e74cebf3f90ba61302169f4c04f5deaecbde7c26de,
+US-101,Sign in to the account,TC-US-101-AC2,Wrong password shows an error,PASS,evidence/TC-US-101-AC2.png,be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838,
+US-102,Send a message through the contact form,TC-US-102-AC1,A complete form is accepted,PASS,evidence/TC-US-102-AC1.png,e302c1a0f53e140c449cc057cfbb87fe7541a1d455e2b1cce37de14a8bdae274,
+US-102,Send a message through the contact form,TC-US-102-AC2,A missing name is rejected,PASS,evidence/TC-US-102-AC2.png,499a16684f2eb277c674ced7908027fddda1aea0a7d82958f2500f5e56aa7879,
+US-103,Sign out of the account,TC-US-103-AC1,Signing out returns to the login page,PASS,evidence/TC-US-103-AC1.png,20d17a4470023f47a521e1c374825bb30a086023532be8fda9a245b4ce5d470d,
+US-103,Sign out of the account,TC-US-103-AC2,The account page is closed after signing out,PASS,evidence/TC-US-103-AC2.png,20d17a4470023f47a521e1c374825bb30a086023532be8fda9a245b4ce5d470d,

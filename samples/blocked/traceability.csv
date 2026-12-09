@@ -1,0 +1,7 @@
+story_id,story_title,case_id,criterion,result,evidence,evidence_sha256,notes
+US-101,Sign in to the account,TC-US-101-AC1,Valid credentials open the account,FAIL,evidence/TC-US-101-AC1.png,be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838,Expected to be on /welcome but the URL is /login.
+US-101,Sign in to the account,TC-US-101-AC2,Wrong password shows an error,PASS,evidence/TC-US-101-AC2.png,be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838,
+US-102,Send a message through the contact form,TC-US-102-AC1,A complete form is accepted,PASS,evidence/TC-US-102-AC1.png,e302c1a0f53e140c449cc057cfbb87fe7541a1d455e2b1cce37de14a8bdae274,
+US-102,Send a message through the contact form,TC-US-102-AC2,A missing name is rejected,PASS,evidence/TC-US-102-AC2.png,499a16684f2eb277c674ced7908027fddda1aea0a7d82958f2500f5e56aa7879,
+US-103,Sign out of the account,TC-US-103-AC1,Signing out returns to the login page,FAIL,evidence/TC-US-103-AC1.png,be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838,"Could not find a button named ""Sign out"" within 3s."
+US-103,Sign out of the account,TC-US-103-AC2,The account page is closed after signing out,FAIL,evidence/TC-US-103-AC2.png,be80487a6b3cec5518a59067cd2f05f864b9a66cf2ca8b031b2aab378a7c4838,"Could not find a button named ""Sign out"" within 3s."

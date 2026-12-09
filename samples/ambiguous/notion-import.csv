@@ -1,0 +1,4 @@
+Name,Story,Criterion,Result,Evidence,Notes
+TC-US-901-AC1,US-901: Deliberately weak criteria (demo of clarification),Vague wording,AMBIGUOUS,evidence/TC-US-901-AC1.txt,"""the page responds quickly and looks nice"" uses the untestable word ""quickly"". Say what is observed."
+TC-US-901-AC2,US-901: Deliberately weak criteria (demo of clarification),No outcome checked,AMBIGUOUS,evidence/TC-US-901-AC2.txt,"AC2 has no ""Then"" step, so nothing is checked. A criterion without an outcome would pass for free."
+TC-US-901-AC3,US-901: Deliberately weak criteria (demo of clarification),Unsupported step,AMBIGUOUS,evidence/TC-US-901-AC3.txt,"""When I open ""https://example.com"""" does not match a supported step. See skills/signoff/SKILL.md for the vocabulary."

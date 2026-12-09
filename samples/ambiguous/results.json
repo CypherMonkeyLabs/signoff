@@ -1,0 +1,62 @@
+{
+  "decision": "BLOCKED",
+  "totals": {
+    "cases": 3,
+    "pass": 0,
+    "fail": 0,
+    "ambiguous": 3
+  },
+  "blockers": [
+    {
+      "storyId": "US-901",
+      "caseId": "TC-US-901-AC1",
+      "kind": "AMBIGUOUS",
+      "message": "\"the page responds quickly and looks nice\" uses the untestable word \"quickly\". Say what is observed."
+    },
+    {
+      "storyId": "US-901",
+      "caseId": "TC-US-901-AC2",
+      "kind": "AMBIGUOUS",
+      "message": "AC2 has no \"Then\" step, so nothing is checked. A criterion without an outcome would pass for free."
+    },
+    {
+      "storyId": "US-901",
+      "caseId": "TC-US-901-AC3",
+      "kind": "AMBIGUOUS",
+      "message": "\"When I open \"https://example.com\"\" does not match a supported step. See skills/signoff/SKILL.md for the vocabulary."
+    }
+  ],
+  "fixtureFault": "none",
+  "cases": [
+    {
+      "id": "TC-US-901-AC1",
+      "story": "US-901",
+      "criterion": "Vague wording",
+      "fingerprint": "4a914104",
+      "result": "AMBIGUOUS",
+      "evidence": "evidence/TC-US-901-AC1.txt",
+      "evidenceSha256": "11f8b3492deca6ef72796c5e3df3608abdc98c1870a4ab61d38237568485e8b7",
+      "notes": "\"the page responds quickly and looks nice\" uses the untestable word \"quickly\". Say what is observed."
+    },
+    {
+      "id": "TC-US-901-AC2",
+      "story": "US-901",
+      "criterion": "No outcome checked",
+      "fingerprint": "646060ac",
+      "result": "AMBIGUOUS",
+      "evidence": "evidence/TC-US-901-AC2.txt",
+      "evidenceSha256": "5fce2900059085432df15409702d19318a148a1f5457fbdf61813b29bd879b22",
+      "notes": "AC2 has no \"Then\" step, so nothing is checked. A criterion without an outcome would pass for free."
+    },
+    {
+      "id": "TC-US-901-AC3",
+      "story": "US-901",
+      "criterion": "Unsupported step",
+      "fingerprint": "76cd31ae",
+      "result": "AMBIGUOUS",
+      "evidence": "evidence/TC-US-901-AC3.txt",
+      "evidenceSha256": "9b9f9624ae85397360514e78eff53ba835ee0970d2712c446f9b49ca5a4f0c55",
+      "notes": "\"When I open \"https://example.com\"\" does not match a supported step. See skills/signoff/SKILL.md for the vocabulary."
+    }
+  ]
+}
